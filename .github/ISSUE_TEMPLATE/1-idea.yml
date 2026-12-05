@@ -1,0 +1,41 @@
+name: 💡 Suggest an idea
+description: Anything you'd add, change or take out. Plain words, no code needed.
+title: "Idea: "
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping build **Lantern League**! Write it the way you'd tell a friend at the ground. One idea per form works best, and a 👍 on other people's ideas counts as a vote.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you add, change or take out?
+      placeholder: A rain-delay night where the pitch gets slippery and the ball skids on after it bounces.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the game is it about?
+      options:
+        - Batting
+        - Bowling
+        - Fielding
+        - Teams and players
+        - Grounds, pitches and weather
+        - Lanterns and surprises
+        - Modes (Quick match, Lantern Cup, Nets, Daily challenge)
+        - Menus, scorecards and records
+        - Look and sound
+        - Something else
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the game better? (optional)
+      placeholder: Every night plays the same right now. Rain would make the toss matter.
+    validations:
+      required: false

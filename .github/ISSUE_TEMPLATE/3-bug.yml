@@ -1,0 +1,37 @@
+name: 🐞 Report a bug
+description: Something broke, froze or looked wrong.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+      placeholder: I lofted a full toss into the lantern, but the score only went up by six.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too? (optional)
+      placeholder: |
+        1. Quick match, Street, 2 overs, Clocktower Chowk
+        2. Batted first and lofted the third ball
+        3. ...
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and computer (optional)
+      placeholder: Chrome on Windows 11
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Game version (optional)
+      description: The "Build …" at the bottom of the title screen. It's filled in for you if you came from the game.
+    validations:
+      required: false

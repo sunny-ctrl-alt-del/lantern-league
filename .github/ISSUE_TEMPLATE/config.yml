@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ▶ Play Lantern League
+    url: https://sunny-ctrl-alt-del.github.io/lantern-league/
+    about: The game itself, free in your browser.
+  - name: 📖 How suggestions work
+    url: https://github.com/sunny-ctrl-alt-del/lantern-league/blob/main/CONTRIBUTING.md
+    about: What happens after you send an idea, and how it gets credited.

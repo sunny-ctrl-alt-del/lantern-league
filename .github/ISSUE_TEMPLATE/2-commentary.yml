@@ -1,0 +1,36 @@
+name: 📣 Write a line for the commentary
+description: The kids on the wall shout a line after every big moment. Give them a new one.
+title: "Commentary: "
+labels: [commentary]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Short, funny and family-friendly works best. Please make it your own line, not one from TV or another game.
+  - type: dropdown
+    id: moment
+    attributes:
+      label: When should they say it?
+      options:
+        - A six
+        - A four
+        - A dot ball
+        - Bowled
+        - Caught
+        - Run out
+        - A dropped catch
+        - A lantern hit
+        - The golden lantern
+        - Aunty's balcony
+        - A smashed window
+        - A close finish
+        - Any time
+    validations:
+      required: true
+  - type: textarea
+    id: lines
+    attributes:
+      label: Your line (or a few)
+      placeholder: That one has gone to deliver the newspaper.
+    validations:
+      required: true
