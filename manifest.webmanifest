@@ -1,0 +1,30 @@
+{
+  "id": "lantern-league",
+  "name": "Lantern League",
+  "short_name": "Lantern League",
+  "description": "Night gully cricket in your browser. Clear the rope, light the lanterns, and stay away from Aunty's balcony.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "orientation": "landscape",
+  "background_color": "#15112e",
+  "theme_color": "#15112e",
+  "categories": ["games", "sports"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "docs/title.jpg", "sizes": "800x450", "type": "image/jpeg", "form_factor": "wide", "label": "The Lantern League title screen" },
+    { "src": "docs/batting.jpg", "sizes": "800x450", "type": "image/jpeg", "form_factor": "wide", "label": "Batting under the lanterns at Clocktower Chowk" }
+  ],
+  "shortcuts": [
+    { "name": "Quick match", "short_name": "Quick match", "url": "./?play=quick", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Nets", "short_name": "Nets", "url": "./?play=nets", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
