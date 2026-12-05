@@ -1,0 +1,33 @@
+// The lane keeps its own little honours board.
+export const ACHIEVEMENTS = [
+  { id: 'first-match', name: 'Lane Regular', desc: 'Finish your first match.', hint: 'Play a match to the last ball.' },
+  { id: 'first-win', name: 'Neighbourhood Hero', desc: 'Win a match.', hint: 'Win any match, in any format.' },
+  { id: 'first-ball-six', name: 'Opening Fireworks', desc: 'Hit a six from the first legal ball of an innings.', hint: 'Swing big from ball one.' },
+  { id: 'three-lanterns', name: 'Lantern Lighter', desc: 'Hit three lanterns in one innings.', hint: 'Aim high at the lights around the rope.' },
+  { id: 'fifty', name: 'Half-Century Club', desc: 'Score 50 with one batter.', hint: 'Bat through, keep the strike.' },
+  { id: 'hundred', name: 'Century Under the Moon', desc: 'Score 100 with one batter.', hint: 'A long net, or a very good night.' },
+  { id: 'metronome', name: 'Metronome', desc: 'Ten perfect shots in one match.', hint: 'The closing ring is the clue.' },
+  { id: 'maiden', name: 'Tight Lines', desc: 'Bowl a maiden over.', hint: 'Six dots. No extras.' },
+  { id: 'five-wicket', name: 'Five-Star Night', desc: 'Take five wickets in an innings.', hint: 'Give the ball to your best bowler.' },
+  { id: 'hat-trick', name: 'Hat-Trick Hero', desc: 'Take three wickets from three balls.', hint: 'Three in a row, same bowler.' },
+  { id: 'aunty-out', name: 'Balcony Regular', desc: 'Hit Aunty’s balcony.', hint: 'She is always watching the leg side.' },
+  { id: 'aunty-win', name: 'Family Dispute', desc: 'Win a match after hitting Aunty’s balcony.', hint: 'Make the mistake, then make up for it.' },
+  { id: 'nail-biter', name: 'Nail Biter', desc: 'Win by one run or one wicket.', hint: 'Keep it close. Too close.' },
+  { id: 'untouched', name: 'Untouched', desc: 'Win without losing a wicket.', hint: 'A clean chase, or a wall of runs.' },
+  { id: 'roof-raiser', name: 'Roof Raiser', desc: 'Hit a six over 90 metres.', hint: 'Perfect timing, full power, clear night.' },
+  { id: 'groundhopper', name: 'Groundhopper', desc: 'Play at all three grounds.', hint: 'Clocktower, Harbour, Railway.' },
+  { id: 'beat-aunty', name: 'Aunty’s XI Beaten', desc: 'Beat the side from the balcony.', hint: 'Find the old code, then find a win.' },
+  { id: 'cup', name: 'Brass Lantern', desc: 'Win the Lantern Cup.', hint: 'Three knockouts. One trophy.' },
+  { id: 'old-school', name: 'Old School', desc: 'Find the old code, or read twelve team notes.', hint: 'Up, up, down, down… or keep turning the almanac pages.' },
+  { id: 'historian', name: 'Lane Historian', desc: 'Discover ten team notes in the Almanac.', hint: 'Play the circuit. Every side has a story.' },
+  { id: 'golden', name: 'Golden Lantern', desc: 'Bring down the golden lantern.', hint: 'One hangs somewhere every match. It does not stay long.' },
+  { id: 'glass', name: 'Window Shopper', desc: 'Hit a six through a lit window.', hint: 'Some of those windows are open for business.' },
+  { id: 'clockwork', name: 'Clockwork', desc: 'Ring the clock tower with a six.', hint: 'Straight down the ground at the Chowk.' },
+  { id: 'splash', name: 'Gone Fishing', desc: 'Land a six in the harbour.', hint: 'The open side of the Harbour Steps.' },
+  { id: 'next-station', name: 'Next Station', desc: 'Land a six on the night train.', hint: 'Wait for the local at the Railway Colony.' },
+  { id: 'perfect-over', name: 'Perfect Over', desc: 'Time all six balls of an over perfectly.', hint: 'Six swings, six perfect rings.' },
+  { id: 'good-boy', name: 'Good Boy', desc: 'Finish a match the stray dog visited.', hint: 'Keep playing. He turns up eventually.' },
+  { id: 'generator', name: 'Generator Kick', desc: 'Play on through a power cut.', hint: 'The lane’s wiring is not what it was.' },
+];
+
+export const ACHIEVEMENT_BY_ID = Object.fromEntries(ACHIEVEMENTS.map((a) => [a.id, a]));
